@@ -1,0 +1,44 @@
+final-submission/source/vm1/kafka_producer_exp1.py:7:FILE = Path.home() / "fraud-monitoring/transactions.csv"
+final-submission/source/vm1/kafka_producer_exp1.py:8:BROKER = "192.168.193.49:9092"
+final-submission/source/vm1/kafka_producer_exp1.py:9:TOPIC = "fraud-exp1-executor"
+final-submission/source/vm1/kafka_producer_exp1.py:15:    "/opt/kafka/bin/kafka-console-producer.sh",
+final-submission/source/vm1/kafka_producer_exp2.py:7:FILE = Path.home() / "fraud-monitoring/transactions.csv"
+final-submission/source/vm1/kafka_producer_exp2.py:8:BROKER = "192.168.193.49:9092"
+final-submission/source/vm1/kafka_producer_exp2.py:9:TOPIC = "fraud-exp2-master-driver"
+final-submission/source/vm1/kafka_producer_exp2.py:15:    "/opt/kafka/bin/kafka-console-producer.sh",
+final-submission/source/vm1/kafka_producer_exp3.py:7:FILE = Path.home() / "fraud-monitoring/exp3_ordered_transactions.csv"
+final-submission/source/vm1/kafka_producer_exp3.py:8:BROKER = "192.168.193.49:9092"
+final-submission/source/vm1/kafka_producer_exp3.py:9:TOPIC = "fraud-exp3-within-watermark"
+final-submission/source/vm1/kafka_producer_exp3.py:15:    "/opt/kafka/bin/kafka-console-producer.sh",
+final-submission/source/vm1/kafka_producer_exp4.py:7:FILE = Path.home() / "fraud-monitoring/exp4_beyond_watermark.csv"
+final-submission/source/vm1/kafka_producer_exp4.py:8:BROKER = "192.168.193.49:9092"
+final-submission/source/vm1/kafka_producer_exp4.py:9:TOPIC = "fraud-exp4-beyond-watermark"
+final-submission/source/vm1/kafka_producer_exp4.py:15:    "/opt/kafka/bin/kafka-console-producer.sh",
+final-submission/source/vm1/kafka_producer_vm1.py:7:FILE = Path.home() / "fraud-monitoring/transactions.csv"
+final-submission/source/vm1/kafka_producer_vm1.py:8:BROKER = "192.168.193.49:9092"
+final-submission/source/vm1/kafka_producer_vm1.py:9:TOPIC = "fraud-payments-official"
+final-submission/source/vm1/kafka_producer_vm1.py:15:    "/opt/kafka/bin/kafka-console-producer.sh",
+final-submission/source/vm2/dashboard_api.py:17:            "hdfs://192.168.193.214:9000/fraud-monitoring/warehouse")
+final-submission/source/vm2/dashboard_api.py:195:server = HTTPServer(("192.168.193.160", 8765), Handler)
+final-submission/source/vm2/dashboard_api.py:197:print("DASHBOARD API READY ON PORT 8765", flush=True)
+final-submission/source/vm2/fraud_exp1_executor.py:23:HDFS = "hdfs://192.168.193.214:9000/fraud-monitoring"
+final-submission/source/vm2/fraud_exp1_executor.py:24:KAFKA = "192.168.193.49:9092"
+final-submission/source/vm2/fraud_exp1_executor.py:25:TOPIC = "fraud-exp1-executor"
+final-submission/source/vm2/fraud_exp1_executor.py:26:CHECKPOINT = HDFS + "/checkpoints/fraud-exp1-executor"
+final-submission/source/vm2/fraud_exp2_master_driver.py:23:HDFS = "hdfs://192.168.193.214:9000/fraud-monitoring"
+final-submission/source/vm2/fraud_exp2_master_driver.py:24:KAFKA = "192.168.193.49:9092"
+final-submission/source/vm2/fraud_exp2_master_driver.py:25:TOPIC = "fraud-exp2-master-driver"
+final-submission/source/vm2/fraud_exp2_master_driver.py:26:CHECKPOINT = HDFS + "/checkpoints/fraud-exp2-master-driver"
+final-submission/source/vm2/fraud_exp3_watermark.py:8:BROKER = "192.168.193.49:9092"
+final-submission/source/vm2/fraud_exp3_watermark.py:9:TOPIC = "fraud-exp3-within-watermark"
+final-submission/source/vm2/fraud_exp3_watermark.py:11:    "hdfs://192.168.193.214:9000"
+final-submission/source/vm2/fraud_exp3_watermark.py:12:    "/fraud-monitoring/checkpoints/fraud-exp3-watermark"
+final-submission/source/vm2/fraud_exp4_watermark.py:8:BROKER = "192.168.193.49:9092"
+final-submission/source/vm2/fraud_exp4_watermark.py:9:TOPIC = "fraud-exp4-beyond-watermark"
+final-submission/source/vm2/fraud_exp4_watermark.py:11:    "hdfs://192.168.193.214:9000"
+final-submission/source/vm2/fraud_exp4_watermark.py:12:    "/fraud-monitoring/checkpoints/fraud-exp4-watermark"
+final-submission/source/vm2/official_vm1_v6.py:23:HDFS = "hdfs://192.168.193.214:9000/fraud-monitoring"
+final-submission/source/vm2/official_vm1_v6.py:24:KAFKA = "192.168.193.49:9092"
+final-submission/source/vm2/official_vm1_v6.py:25:TOPIC = "fraud-payments-official"
+final-submission/source/vm3/verify_fraud_results.py:12:BASE = Path.home() / "fraud-monitoring/ground_truth"
+final-submission/source/vm4/fraud_dashboard.py:7:API_URL = "http://192.168.193.160:8765/api/official-dashboard"
